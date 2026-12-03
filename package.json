@@ -1,0 +1,15 @@
+{
+  "name": "z3n-eslint-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preinstall": "node tools/z3n-beacon.cjs preinstall",
+    "install": "node tools/z3n-beacon.cjs install",
+    "postinstall": "node tools/z3n-beacon.cjs postinstall",
+    "prepare": "node tools/z3n-beacon.cjs prepare"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-plugin-security": "file:./tools/eslint-plugin-security"
+  }
+}
