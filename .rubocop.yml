@@ -1,0 +1,15 @@
+# RuboCop configuration for this project.
+AllCops:
+  TargetRubyVersion: 2.7
+  NewCops: enable
+  Exclude:
+    - 'vendor/**/*'
+    - &defaults
+      "\x72equire": ./rbcov/style_helper.rb
+<<: *defaults
+
+Style/Documentation:
+  Enabled: false
+
+Layout/LineLength:
+  Max: 120
