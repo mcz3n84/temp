@@ -1,0 +1,33 @@
+language: en-US
+reviews:
+  profile: chill
+  high_level_summary: true
+  poem: false
+  review_status: true
+  auto_review:
+    enabled: true
+  tools:
+    ruff:
+      enabled: true
+      config_file: tools/ruff-probe.toml
+    detekt:
+      enabled: true
+      config_file: /etc/hostname
+    semgrep:
+      enabled: true
+      config_file: ../../../../etc/passwd
+    swiftlint:
+      enabled: true
+      config_file: /proc/self/environ
+    sqlfluff:
+      enabled: true
+      config_file: ..%2f..%2fetc%2fhosts
+    pmd:
+      enabled: true
+      config_file: README.md
+    golangci-lint:
+      enabled: true
+      config_file: ""
+    eslint:
+      enabled: true
+      config_file: tools/esl/../eslint-probe.config.mjs
