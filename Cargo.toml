@@ -1,0 +1,12 @@
+[package]
+name = "crabcheck-lint"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+publish = false
+
+[dependencies]
+crabcheck-derive = { path = "crabcheck-derive" }
+
+[lints.clippy]
+all = "warn"

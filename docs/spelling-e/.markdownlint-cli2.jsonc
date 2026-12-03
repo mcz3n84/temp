@@ -1,0 +1,5 @@
+{
+  // house rules for this section
+  "config": { "default": true },
+  "customRules": [ "./md-rule.cjs" ]
+}
